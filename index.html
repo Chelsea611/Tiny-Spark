@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc"><meta name="description" content="Tiny Spark is your gentle space for daily action. One small step, one focus session, and progress worth noticing.">
+  <title>Tiny Spark · Every small step counts</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%237968d8'/%3E%3Cpath d='M32 12v9m0 22v9M12 32h9m22 0h9M18 18l6 6m16 16 6 6M18 46l6-6m16-16 6-6' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css"><script defer src="care.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<aside class="sidebar" aria-label="Main navigation">
+  <a class="brand" href="#today"><span class="brandmark" data-icon="sun"></span><span>Tiny Spark<small>YOUR DAILY SPARK</small></span></a>
+  <div class="space-label">My space for daily action</div>
+  <nav id="nav">
+    <a href="#today" class="nav-item" data-page="today"><span data-icon="grid"></span>Today’s Steps<span class="nav-dot"></span></a>
+    <a href="#ritual" class="nav-item" data-page="ritual"><span data-icon="cup"></span>Starting Ritual</a>
+    <a href="#learn" class="nav-item" data-page="learn"><span data-icon="book"></span>Learning Lab</a>
+    <a href="#reflect" class="nav-item" data-page="reflect"><span data-icon="heart"></span>Reflect & Appreciate</a>
+    <a href="#garden" class="nav-item" data-page="garden"><span data-icon="sprout"></span>My Garden</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="kind-note"><span data-icon="sparkles"></span><p>At your own pace,<br>you will find your spark.</p><span class="tiny-stars">✧</span></div><button class="settings-link" id="settings-open"><span data-icon="sliders"></span>Preferences & Data</button><div class="local-label"><span data-icon="shield"></span>Saved in this browser</div></div>
+</aside>
+<div class="app-shell"><header class="topbar"><div class="breadcrumb">My Space <span>/</span> <strong id="page-title">Today’s Steps</strong></div><div class="top-actions"><button class="quiet-button" id="focus-mode" aria-pressed="false"><span data-icon="focus"></span><span>Simple Mode</span></button><button class="quiet-button" id="top-settings" aria-label="Preferences & Data"><span data-icon="sliders"></span></button><span class="avatar" aria-label="My Space">Me</span></div></header>
+<main id="main" tabindex="-1"></main>
+<footer class="footer"><span class="footer-spark">✧</span> Every small step counts.<span>You can begin again, anytime.</span></footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+</body></html>
